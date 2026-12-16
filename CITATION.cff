@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below, and cite the policy brief it supports."
+type: dataset
+title: "Beyond the network: SIDS country dataset"
+abstract: "E-government indicators for 37 small island developing States from the UN E-Government Surveys 2022, 2024 and 2026, with IDFI calculations of change and position against the world average."
+version: "1.0"
+date-released: "2026-11-21"
+license: CC-BY-4.0
+repository-code: "https://github.com/islanddigitalfutures/beyond-the-network"
+url: "https://islanddigitalfutures.org/publications/beyond-the-network"
+authors:
+  - family-names: Shareef
+    given-names: Mohamed
+    orcid: "https://orcid.org/0009-0001-5480-6515"
+    affiliation: "Island Digital Futures Institute"
+keywords:
+  - small island developing states
+  - e-government
+  - UN E-Government Survey
+  - digital government
+  - open data
+references:
+  - type: report
+    title: "Beyond the network: Small island developing States in the UN E-Government Survey 2026 (Policy Brief, Version 1.0)"
+    authors:
+      - family-names: Shareef
+        given-names: Mohamed
+        orcid: "https://orcid.org/0009-0001-5480-6515"
+    institution:
+      name: "Island Digital Futures Institute"
+    year: 2026
+    doi: "10.13140/RG.2.2.23362.75206"
+    url: "https://islanddigitalfutures.org/publications/beyond-the-network"
