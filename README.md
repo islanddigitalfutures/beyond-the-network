@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/islanddigitalfutures/.github/raw/main/profile/idfi-banner-dark.png">
-  <img alt="Island Digital Futures Institute" src="https://github.com/islanddigitalfutures/.github/raw/main/profile/idfi-banner-light.png" width="100%">
-</picture>
+<img alt="Island Digital Futures Institute. Digital futures, on island terms. Sustainable Development Goals 4, 5, 8, 9, 10, 13, 16 and 17." src="https://github.com/islanddigitalfutures/.github/raw/main/profile/idfi-banner-dark.png" width="100%">
 
 # Beyond the network: SIDS country dataset
 
